@@ -1,0 +1,31 @@
+.menu-rapido a {
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.menu-rapido a:hover {
+    transform: translateY(-2px);
+}
+
+.grilla-platos > .tarjeta-plato {
+    transition: transform 0.25s ease;
+}
+
+.tarjeta-plato:hover {
+    transform: translateY(-4px);
+}
+
+.campo-pedido input[type="text"],
+.campo-pedido input[type="tel"],
+.campo-pedido select,
+.campo-pedido textarea {
+    transition: border-color 0.25s ease;
+}
+
+.btn-enviar,
+.btn-limpiar {
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-enviar:hover {
+    transform: translateY(-2px);
+}

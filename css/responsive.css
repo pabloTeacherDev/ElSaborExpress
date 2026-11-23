@@ -1,0 +1,20 @@
+@media (max-width: 720px) {
+    .cabecera-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .grilla-platos,
+    .multimedia-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .botones-pedido {
+        flex-direction: column;
+    }
+
+    .btn-enviar,
+    .btn-limpiar {
+        width: 100%;
+    }
+}

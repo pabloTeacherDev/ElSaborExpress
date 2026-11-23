@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Sabor Express - Catálogo y Pedidos</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/animaciones.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="cabecera-inner">
+            <div class="marca-express">
+                <h1>El Sabor Express</h1>
+                <p><em>Delivery Rápido y Antojos al Instante</em></p>
+            </div>
+
+            <nav class="menu-rapido">
+                <span class="etiqueta-menu">Menú Rápido:</span>
+                <a href="#platos">Platos</a>
+                <a href="#promos">Promos</a>
+                <a href="#multimedia">Videos</a>
+                <a href="#pedido">Pedir</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <section id="platos" class="seccion">
+            <h2 class="titulo-seccion">Nuestro Menú Destacado</h2>
+            <p class="subtitulo-seccion">Conoce nuestra variedad de especialidades organizadas en cuadrícula:</p>
+
+            <div class="grilla-platos">
+                <article class="tarjeta-plato">
+                    <span class="badge-plato">Top</span>
+                    <img src="imagenes/imagen1.jpg" alt="Hamburguesa Clásica">
+                    <div class="cuerpo-plato">
+                        <h3>1. Burger La Monstruosa</h3>
+                        <p>Doble carne, tocino y queso fundido.</p>
+                        <p class="precio-plato">S/ 28.00</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-plato">
+                    <img src="imagenes/imagen2.jpg" alt="Salchipapa Suprema">
+                    <div class="cuerpo-plato">
+                        <h3>2. Salchipapa Suprema</h3>
+                        <p>Hot dog, chorizo y papas nativas.</p>
+                        <p class="precio-plato">S/ 22.00</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-plato">
+                    <img src="imagenes/imagen3.jpg" alt="Broaster Crocante">
+                    <div class="cuerpo-plato">
+                        <h3>3. Pollo Broaster</h3>
+                        <p>2 Piezas crocantes con papas y cremas.</p>
+                        <p class="precio-plato">S/ 18.00</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-plato">
+                    <span class="badge-plato">Picante</span>
+                    <img src="imagenes/imagen4.jpg" alt="Alitas BBQ">
+                    <div class="cuerpo-plato">
+                        <h3>4. Alitas BBQ Picantes</h3>
+                        <p>10 Unidades bañadas en salsa de la casa.</p>
+                        <p class="precio-plato">S/ 25.00</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="promos" class="seccion">
+            <h2 class="titulo-seccion">Combos del Día</h2>
+            <p class="subtitulo-seccion">Aprovecha nuestros packs especiales:</p>
+
+            <div class="tabla-envoltorio">
+                <table class="tabla-combos">
+                    <thead>
+                        <tr>
+                            <th>Combo</th>
+                            <th>Descripción</th>
+                            <th>Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Dúo Fast</strong></td>
+                            <td>2 Burgers + 2 Papas + 2 Gaseosas</td>
+                            <td>S/ 48.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Familiar</strong></td>
+                            <td>8 Piezas de Pollo + Papas grandes + Gaseosa 1.5L</td>
+                            <td>S/ 65.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="multimedia" class="seccion">
+            <h2 class="titulo-seccion">Multimedia</h2>
+
+            <div class="multimedia-grid">
+                <div class="caja-media">
+                    <h3>Spot Comercial (Video)</h3>
+                    <video controls>
+                        <source src="video_burger.mp4" type="video/mp4">
+                        Tu navegador no soporta video.
+                    </video>
+                </div>
+
+                <div class="caja-media">
+                    <h3>Jingle Radial (Audio)</h3>
+                    <audio controls>
+                        <source src="jingle.mp3" type="audio/mpeg">
+                        Tu navegador no soporta audio.
+                    </audio>
+                </div>
+            </div>
+        </section>
+
+        <section id="pedido" class="seccion">
+            <h2 class="titulo-seccion">Formulario Rápido de Pedido</h2>
+            <p class="subtitulo-seccion">Ingresa tus datos y solicita tu delivery al instante:</p>
+
+            <form action="#" method="POST" class="formulario-pedido">
+                <div class="campo-pedido">
+                    <label for="nombre">Nombre y Apellido:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Carlos Ruiz" required>
+                </div>
+
+                <div class="campo-pedido">
+                    <label for="tel">Celular de Contacto:</label>
+                    <input type="tel" id="tel" name="tel" placeholder="999888777" required>
+                </div>
+
+                <div class="campo-pedido">
+                    <label for="dir">Dirección de Entrega:</label>
+                    <input type="text" id="dir" name="dir" placeholder="Av. Principal 123" required>
+                </div>
+
+                <div class="campo-pedido">
+                    <label for="pago">Método de Pago:</label>
+                    <select id="pago" name="pago">
+                        <option value="yape">Yape / Plin</option>
+                        <option value="efectivo">Efectivo</option>
+                        <option value="tarjeta">Tarjeta POS</option>
+                    </select>
+                </div>
+
+                <div class="campo-pedido">
+                    <span class="etiqueta-grupo">¿Deseas salsas extras?</span>
+                    <div class="opciones-check">
+                        <label><input type="checkbox" name="salsa" value="aji"> Ají casero</label>
+                        <label><input type="checkbox" name="salsa" value="tartara" checked> Tártara</label>
+                    </div>
+                </div>
+
+                <div class="campo-pedido">
+                    <label for="nota">Comentarios para el motorizado:</label>
+                    <textarea id="nota" name="nota" rows="3" placeholder="Ej. Tocar fuerte el timbre..."></textarea>
+                </div>
+
+                <div class="botones-pedido">
+                    <button type="submit" class="btn-enviar">Enviar Pedido</button>
+                    <button type="reset" class="btn-limpiar">Limpiar</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 El Sabor Express. Todos los derechos reservados. | <a href="#platos">Ir arriba</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
